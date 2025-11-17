@@ -80,14 +80,4 @@ If you have any questions about this Privacy Policy, you can contact:
 
 Email: apopandreev93@gmail.com
 
-✔ Ready to use!
 
-If you want, I can also generate:
-
-a Terms of Service
-
-a short-form privacy summary for Play Store
-
-a simple HTML page so you can host it on misly.io right now
-
-Just tell me what you want.
